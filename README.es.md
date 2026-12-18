@@ -261,7 +261,7 @@ Ver [LICENSE](LICENSE) para texto completo.
 
 ## 👤 Contacto
 
-Mihai Gabriel Laudoiu — mihai@laudoiu.com
+Mihai Gabriel Laudoiu — github.com/MihaiGabrielLaudoiu
 
 ---
 
