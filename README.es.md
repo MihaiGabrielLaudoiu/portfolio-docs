@@ -63,7 +63,7 @@ flowchart LR
 1. **Build**: `docker compose build` → Node 22 instala deps → `astro build` genera sitio estático en `/app/dist`
 2. **Runtime**: nginx:alpine copia `/app/dist` → `/usr/share/nginx/html` + `nginx.conf` custom
 3. **Serve**: nginx escucha en puerto 80 → mapeado a puerto 3081 del host (127.0.0.1 solo)
-4. **Acceso**: Navegador → `http://192.168.0.250:3081` → nginx sirve archivos estáticos
+4. **Acceso**: Navegador → `http://192.0.2.10:3081` → nginx sirve archivos estáticos
 5. **Three.js**: Carga módulo WASM para gráficos 3D, partículas interactivas responden al ratón
 
 ---
@@ -267,13 +267,13 @@ Mihai Gabriel Laudoiu — mihai@laudoiu.com
 
 ## 📅 Origen y Configuración en Este PC
 
-- **Servidor:** 192.168.0.250 (home lab Ubuntu 24.04)
+- **Servidor:** 192.0.2.10 (home lab Ubuntu 24.04)
 - **Puerto:** 3081 (mapeado desde puerto 80 del contenedor, solo localhost: `127.0.0.1:3081`)
 - **Código fuente:** `~/docker/portfolio/` (Astro 7 + Three.js + TypeScript)
 - **Build:** Multi-stage Docker (Node 22 Alpine → nginx Alpine)
 - **Proxy reverso:** Ninguno (acceso directo a puerto via SSH tunnel o red local)
 - **Inicio:** Junio 2026 (desplegado via docker-compose en `~/docker/portfolio/`)
-- **Acceso:** `http://192.168.0.250:3081` (desde LAN) o SSH tunnel a localhost:3081
+- **Acceso:** `http://192.0.2.10:3081` (desde LAN) o SSH tunnel a localhost:3081
 
 **Propósito en este servidor:** Sitio web portfolio personal mostrando proyectos, habilidades, y fondo 3D interactivo — auto-hospedado, estático, rápido.
 

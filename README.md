@@ -63,7 +63,7 @@ flowchart LR
 1. **Build**: `docker compose build` → Node 22 installs deps → `astro build` generates static site in `/app/dist`
 2. **Runtime**: nginx:alpine copies `/app/dist` → `/usr/share/nginx/html` + custom `nginx.conf`
 3. **Serve**: nginx listens on port 80 → mapped to host port 3081 (127.0.0.1 only)
-4. **Access**: Browser → `http://192.168.0.250:3081` → nginx serves static files
+4. **Access**: Browser → `http://192.0.2.10:3081` → nginx serves static files
 5. **Three.js**: Loads WASM module for 3D graphics, interactive particles respond to mouse
 
 ---
@@ -267,13 +267,13 @@ Mihai Gabriel Laudoiu — mihai@laudoiu.com
 
 ## 📅 Origin & Configuration on This PC
 
-- **Server:** 192.168.0.250 (home lab Ubuntu 24.04)
+- **Server:** 192.0.2.10 (home lab Ubuntu 24.04)
 - **Port:** 3081 (mapped from container port 80, localhost only: `127.0.0.1:3081`)
 - **Source code:** `~/docker/portfolio/` (Astro 7 + Three.js + TypeScript)
 - **Build:** Multi-stage Docker (Node 22 Alpine → nginx Alpine)
 - **Reverse proxy:** None (direct port access via SSH tunnel or local network)
 - **Started:** June 2026 (deployed via docker-compose in `~/docker/portfolio/`)
-- **Access:** `http://192.168.0.250:3081` (from LAN) or SSH tunnel to localhost:3081
+- **Access:** `http://192.0.2.10:3081` (from LAN) or SSH tunnel to localhost:3081
 
 **Purpose on this server:** Personal portfolio website showcasing projects, skills, and 3D interactive background — self-hosted, static, fast.
 
